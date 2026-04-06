@@ -72,6 +72,8 @@ cargo test --workspace
 
 - [`USAGE.md`](./USAGE.md) — quick commands, auth, sessions, config, parity harness
 - [`rust/README.md`](./rust/README.md) — crate map, CLI surface, features, workspace layout
+- [`docs/harness-architecture-flowchart.md`](./docs/harness-architecture-flowchart.md) — high-level harness architecture flowchart
+- [`docs/harness-turn-sequence.md`](./docs/harness-turn-sequence.md) — single-turn runtime sequence diagram
 - [`PARITY.md`](./PARITY.md) — parity status for the Rust port
 - [`rust/MOCK_PARITY_HARNESS.md`](./rust/MOCK_PARITY_HARNESS.md) — deterministic mock-service harness details
 - [`ROADMAP.md`](./ROADMAP.md) — active roadmap and open cleanup work
